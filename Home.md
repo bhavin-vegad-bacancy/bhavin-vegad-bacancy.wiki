@@ -44,3 +44,6 @@ The user is not logged into the application.
 </details>
 
 ***
+<!-- Ensure that you have filled in, checked, and satisfied (where necessary) the below requirements: -->
+
+- [] You have assigned yourself, requested at least one reviewer, and set appropriate labels (including "No QA Needed" if this is a work in progress) for this PR
