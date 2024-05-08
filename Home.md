@@ -37,8 +37,8 @@ The user is not logged into the application.
 <details>
 <summary>Expected Results</summary>
 
-* [ ] The signup process should be completed successfully without any errors.
-* [ ] After successful signup, the user should be able to login using the same credentials.
+- [X] The signup process should be completed successfully without any errors.
+- [ ] After successful signup, the user should be able to login using the same credentials.
 * [ ] The application should prevent signup with an email address that is already registered.
 * [ ] The application should display appropriate error messages for empty input fields and invalid email format during signup.
 </details>
