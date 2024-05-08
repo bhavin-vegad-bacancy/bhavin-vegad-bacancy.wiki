@@ -41,6 +41,12 @@ The user is not logged into the application.
 - [ ] After successful signup, the user should be able to login using the same credentials.
 * [ ] The application should prevent signup with an email address that is already registered.
 * [ ] The application should display appropriate error messages for empty input fields and invalid email format during signup.
+- [x] #739
+- [ ] https://github.com/octo-org/octo-repo/issues/740
+- [ ] Add delight to the experience when all tasks are complete :tada:
 </details>
 
 ***
+- [x] #739
+- [ ] https://github.com/octo-org/octo-repo/issues/740
+- [ ] Add delight to the experience when all tasks are complete :tada:
